@@ -18,3 +18,9 @@ if yubi > aeri:
     print(f'Largest : ', yubi)
 else:
     print(f"Largest : ", aeri)
+
+
+yua = input("Akaro")
+mia = input("onaia")
+
+ 
